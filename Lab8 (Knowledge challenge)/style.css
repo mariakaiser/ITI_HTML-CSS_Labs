@@ -1,0 +1,271 @@
+
+
+/* font taken from google fonts */
+.capriola-regular {
+  font-family: "Capriola", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+*
+{
+    box-sizing: border-box;
+}
+
+body
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background : linear-gradient(to right, #EFDCE1 , #C8E1FB);
+}
+
+.sub_body
+{
+    width: 45%;
+    height: 95%;
+    background: aliceblue;
+    border-radius: 5%;
+    overflow: hidden;  
+}
+
+.top_part
+{
+    position: relative;
+    width: 100%;
+    height: 25%;
+    /* background-color: #8878F5; */
+    background-image: url(images/purpleBg.jpeg);
+    background-size: cover;
+}
+
+.QuestionMark
+{
+    position: absolute;
+    left: 5%;
+    top: 15%;
+    width: 5%;
+    aspect-ratio: 1 / 1;
+    background: url(images/QuestionMark.jpeg) center / cover no-repeat;
+    border-radius: 15px;
+    transform: rotate(-10deg);
+}
+
+.top_part h1
+{
+    position: absolute;
+    margin: 0px;
+    color: aliceblue;
+    left: 12%;
+    top: 15%;
+}
+
+.top_part p
+{
+    position: absolute;
+    margin: 0px;
+    color: aliceblue;
+    left: 12%;
+    top: 37%;
+}
+
+.QuestionNum
+{
+    position: absolute;
+    margin: 0px;
+    color: aliceblue;
+    left: 5%;
+    top: 65%;
+    padding: 2% 3%;
+    background: #7175ED;
+    border-radius: 9999px;
+}
+
+.timer
+{
+    position: absolute;
+    margin: 0px;
+    color: aliceblue;
+    right: 25%;
+    top: 65%;
+    padding: 2% 4%;
+    background: #D23726;
+    border-radius: 9999px;
+}
+
+.top_part i
+{
+    margin-right: 7px;
+}
+
+.score
+{
+    position: absolute;
+    margin: 0px;
+    color: aliceblue;
+    right: 5%;
+    top: 65%;
+    padding: 2% 4%;
+    background: #7175ED;
+    border-radius: 9999px;
+}
+
+.progress_text
+{
+    width: 100%;
+    height: 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;  
+}
+
+.progress_text span
+{
+    margin: 5% 5%;
+    color: gray;
+}
+
+.progress {
+  margin: 0% 5%;
+  width: 90%;
+  height: 12px;
+  background: rgba(65, 105, 225, 0.2);   /* the empty track */
+  border-radius: 9999px;
+  overflow: hidden;                     
+}
+
+.progress_fill {
+  width: 30%;                     
+  height: 100%;
+  background: #4169E1;
+  border-radius: 9999px;
+  transition: width 0.4s ease;  
+}
+
+.Question p
+{
+    text-align: center;
+    font-size: 25px;
+}
+
+.answers
+{
+    width: 100%;
+    height: 40%;
+    display: flex;
+    flex-direction: column;
+}
+
+.answer_card
+{
+    padding: 1% 0px;
+    flex: 1;
+    border: 1px solid rgb(138, 137, 137 , 0.5);
+    margin: 1% 2%;
+    border-radius: 15px;
+
+    display: flex;
+    justify-content: space-between;   /* choice on the left, icon on the right */
+    align-items: center;              /* vertically centered */
+}
+
+.letter_box
+{
+    display: inline-flex;
+    width: 40px;
+    height: 40px;
+    background: #35A3FF;
+    /* display: flex; */
+    justify-content: center;
+    align-items: center;
+    border-radius: 20%;
+    margin: 1% 2%;
+}
+
+
+.letter_box p
+{
+    color: aliceblue;
+}
+
+.choice
+{
+    display: flex;
+    align-items: center;   /* letter box and text on the same line */
+    gap: 8px;
+}
+
+.answer_card > div
+{
+    margin: 0px 3%;
+}
+
+.B
+{
+    background: #00AA83;
+}
+
+.C
+{
+    background: #FFC534;
+}
+
+.D
+{
+    background: #FF7C5A;
+}
+
+.answer_card:active
+{
+    background-color: #D8F4F0;
+    border: 2px solid #00AA83;
+    box-shadow: 1px 1px 2px 1px #00AA83;
+}
+
+.answer_card:active i
+{
+    color: #00AA83;
+}
+
+.time_up
+{
+    color: #D23726;
+    margin-left: 5%;
+}
+
+.footer
+{
+    position: relative;
+    height: 5%;
+}
+
+.next_question
+{
+    position: absolute;
+    margin: 0px;
+    color: aliceblue;
+    left: 5%;
+    padding: 2% 5%;
+    background: aliceblue;
+    border-radius: 9999px;
+    color: #7175ED;
+    border: 1px solid #7175ED;
+}
+
+.submit_answer
+{
+    position: absolute;
+    margin: 0px;
+    color: aliceblue;
+    right: 5%;
+    padding: 2% 5%;
+    background: #7175ED;
+    border-radius: 9999px;
+}
+
+.submit_answer:hover
+{
+    background: #B0B1F4;
+    border: 1px solid #7175ED;
+}
