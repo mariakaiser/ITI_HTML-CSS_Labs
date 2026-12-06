@@ -1,0 +1,155 @@
+
+body {
+  display: flex;
+  justify-content: center;   /* horizontal */
+  align-items: center;       /* vertical */
+  height: 100%;             /* needed for vertical centering */
+}
+
+.sub_body
+{
+    width: 80%;
+    height: 90%;
+    border: 4px solid yellow;
+    border-radius: 20px;
+    /* box-shadow: x-offset  y-offset  blur  spread  color; */
+    box-shadow: 10px 10px 20px 5px hotpink,
+                inset 10px 10px 20px turquoise,
+                inset -10px -10px 20px turquoise;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: transform 2s ease , box-shadow 2s ease;
+}
+
+.sub_body:hover
+{
+  transform: skewX(15deg);
+  box-shadow: 10px 10px 20px 5px #00BFFF,
+                inset 10px 10px 20px turquoise,
+                inset -10px -10px 20px turquoise;
+}
+
+.sub_body:active
+{
+    transform: scale(0.5);
+    box-shadow: 10px 10px 20px 5px orange,
+            inset 10px 10px 20px orange,
+            inset -10px -10px 20px orange;
+
+}
+
+.boxes_container
+{
+    width: 95%;
+    height: 95%;
+    display: flex;
+    flex-direction: row;
+    gap: 2%;
+}
+
+.box1
+{
+    background: linear-gradient(to right, #9ACD32, white, #9ACD32);
+    flex: 1;
+    display: flex;
+    border: 5px solid black;
+    border-radius: 20px;
+    justify-content: center;
+    align-items: center;
+}
+
+.box2
+{
+    flex: 2.5;
+    border: 5px solid blue;
+    border-radius: 20px;
+    box-shadow: inset 20px 20px 40px 10px turquoise;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.box1 div
+{
+    height: 90%;
+    flex: 1;
+    padding: 0px 3%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.box1 p
+{
+    text-align: center;
+    line-height: 1.6;
+    font-size: large;
+}
+
+.box1:hover
+{
+    text-decoration: underline;
+}
+
+.middle_text
+{
+    border-left: 3px solid red;
+    border-right: 3px solid red;
+}
+
+.middle_text span
+{
+    background: red;
+    padding: 3%;
+    transition: background-color 2s ease;
+}
+
+.middle_text span:hover
+{
+    background: linear-gradient(to bottom, red , yellow);
+}
+
+.middle_text span:active
+{
+    background: linear-gradient(to bottom, green , #00BFFF );
+}
+
+.images_grid
+{
+    height: 90%;
+    aspect-ratio: 1 / 1;  
+    display: grid;
+    grid-template-rows: 1fr 1fr 1fr 1fr;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 5%;
+}
+
+.images_grid div
+{
+    border: 3px solid blue;
+    box-shadow: 2px 5px 7px 2px hotpink;
+    transition: transform 2s ease , box-shadow 2s ease;
+}
+
+.images_grid img
+{
+    width: 100%;
+    height: 100%;
+}
+
+.images_grid div:hover
+{
+    transform: scale(1.4);
+    box-shadow: 2px 5px 7px 2px yellow;
+}
+
+.images_grid div:active
+{
+    transform: scale(4);
+    box-shadow: 2px 5px 7px 2px red;
+}
+
+
+

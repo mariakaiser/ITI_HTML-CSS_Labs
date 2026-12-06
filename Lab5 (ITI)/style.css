@@ -1,0 +1,179 @@
+
+*
+{
+    font-family: Arial, sans-serif;
+}
+
+body
+{
+    margin: 0px;
+
+}
+
+.page
+{
+    background-image: url("https://iti-talent-summit.lovable.app/__l5e/assets-v1/897bf220-ecda-4f37-a566-6f08915b854e/iti-logo-color.png");
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;   /* horizontal */
+    align-items: center;  
+}
+
+.nav_bar
+{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly; 
+    background: red;
+}
+
+.nav_bar h3
+{
+    color: aliceblue;
+}
+
+.page div
+{
+    display: flex;
+    flex-direction: column; 
+    justify-content: center;
+    align-items: center;
+}
+
+.page button
+{
+    padding: 20px 30px;
+    border-radius: 0.5rem;
+    font-weight: bold;
+    background: linear-gradient(to right ,red, white);
+}
+
+.page button:hover
+{
+    background: linear-gradient(to right , white, red);
+}
+
+.bottom_part
+{
+    display: flex;
+    flex-direction: row;
+}
+
+.map
+{
+    flex: 1;
+}
+
+.cards
+{
+    flex: 4;
+}
+
+.map img
+{
+    margin: 2% 10%;
+    width: 100%;
+}
+
+.cards
+{
+    margin: 3% 5%;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;   /* 3 columns, middle is twice as wide */
+    grid-template-rows: 1fr  1fr;
+    gap: 10% 2%;  
+}
+
+.card
+{
+    background-color: #F5F5F5;
+    border-radius: 1rem;
+}
+
+.icon
+{
+    display: inline-block;
+    padding: 5%;
+    color: #941A1E;
+    font-size: 17px;
+}
+
+.card span
+{
+    color: gray;
+    font-weight: bold;
+    font-size: larger;
+}
+
+.card span:hover
+{
+    color: #941A1E;
+}
+
+
+.Branch
+{
+    margin-left: 23%;
+    color: gray;
+}
+
+.red_box
+{
+    display: inline-block;
+    width: 15px;
+    height: 15px;
+    background : #941A1E;
+    border-radius: 2px;
+    margin: 0px 10px;
+}
+
+.gray_box
+{
+    display: inline-block;
+    width: 15px;
+    height: 15px;
+    background : gray;
+    border-radius: 2px;
+    margin: 0px 10px;
+}
+
+.footer
+{
+    padding-left: 3%;
+    display: flex;
+    flex-direction: row; 
+    margin-top: 30px;
+    background: #20232A
+
+}
+
+.Contact_us
+{
+    flex: 1;
+}
+
+.Follow_us
+{
+    flex: 1;
+}
+
+.footer h3
+{
+    margin: 2% 0%;
+    color:  aliceblue;
+}
+
+.footer p
+{
+    color:  aliceblue;
+}
+
+.Follow_us i {
+  color: aliceblue;
+  font-size: 24px;
+  margin-right: 15px;
+}
